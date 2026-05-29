@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - Estufa de Soja Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cabeçalho com menu de navegação -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🌱 <span>Soja Sustentável</span></h1>
+                <p>Estufa de Alta Tecnologia</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#problema">Problema x Solução</a></li>
+                    <li><a href="#tecnologia">Tecnologia</a></li>
+                    <li><a href="#beneficios">Benefícios</a></li>
+                    <li><a href="#quiz">Quiz</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção Home (Banner principal) -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Agro Forte, Futuro Sustentável</h2>
+                <h1>🌿 Equilíbrio entre Produção e Meio Ambiente</h1>
+                <p>Descubra como a estufa de soja revoluciona o cultivo tradicional, unindo tecnologia de ponta com respeito à natureza.</p>
+                <button class="btn" onclick="scrollToSection('tecnologia')">Explorar Tecnologia</button>
+            </div>
+            <div class="hero-image">
+                <div class="estufa-icon">🏠🌱</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Problema x Solução -->
+    <section id="problema" class="problema">
+        <div class="container">
+            <h2 class="section-title">⚖️ O Equilíbrio Necessário</h2>
+            <div class="cards-container">
+                <div class="card problema-card">
+                    <div class="card-icon">⚠️</div>
+                    <h3>Cultivo Tradicional</h3>
+                    <ul>
+                        <li>❌ Desmatamento de áreas nativas</li>
+                        <li>❌ Uso excessivo de agrotóxicos</li>
+                        <li>❌ Consumo alto de água</li>
+                        <li>❌ Erosão do solo</li>
+                        <li>❌ Emissão de carbono</li>
+                    </ul>
+                </div>
+                <div class="card solucao-card">
+                    <div class="card-icon">✅</div>
+                    <h3>Estufa Sustentável</h3>
+                    <ul>
+                        <li>✅ Zero desmatamento</li>
+                        <li>✅ Controle biológico de pragas</li>
+                        <li>✅ Economia de 90% de água</li>
+                        <li>✅ Solo protegido e fértil</li>
+                        <li>✅ Carbono neutro</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Tecnologia -->
+    <section id="tecnologia" class="tecnologia">
+        <div class="container">
+            <h2 class="section-title">🔬 Tecnologia de Ponta na Estufa</h2>
+            <div class="tech-grid">
+                <div class="tech-item">
+                    <div class="tech-icon">💧</div>
+                    <h3>Irrigação por Gotejamento</h3>
+                    <p>Economiza até 90% de água em comparação ao cultivo tradicional, direcionando água diretamente às raízes.</p>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon">☀️</div>
+                    <h3>Energia Solar</h3>
+                    <p>Painéis fotovoltaicos alimentam sensores, ventilação e sistema de automação da estufa.</p>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon">📡</div>
+                    <h3>Sensores IoT</h3>
+                    <p>Monitoramento em tempo real: umidade, temperatura, pH do solo e nutrientes via celular.</p>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon">🐞</div>
+                    <h3>Controle Biológico</h3>
+                    <p>Uso de joaninhas e fungos benéficos para eliminar pragas sem agrotóxicos.</p>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon">🔄</div>
+                    <h3>Hidroponia</h3>
+                    <p>Cultivo sem solo, utilizando água enriquecida com nutrientes, 3 colheitas por ano.</p>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon">📊</div>
+                    <h3>Inteligência Artificial</h3>
+                    <p>Algoritmos preveem pragas e otimizam o ciclo de crescimento da soja.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Benefícios com gráfico interativo -->
+    <section id="beneficios" class="beneficios">
+        <div class="container">
+            <h2 class="section-title">📊 Benefícios da Estufa de Soja</h2>
+            <div class="beneficios-container">
+                <div class="grafico">
+                    <h3>Comparativo de Sustentabilidade</h3>
+                    <canvas id="graficoComparativo" width="400" height="300"></canvas>
+                    <p class="fonte-dados">*Dados baseados em pesquisas da Embrapa (2024)</p>
+                </div>
+                <div class="lista-beneficios">
+                    <div class="beneficio-item">
+                        <span class="numero">+200%</span>
+                        <p>Produtividade por hectare</p>
+                    </div>
+                    <div class="beneficio-item">
+                        <span class="numero">-90%</span>
+                        <p>Consumo de água</p>
+                    </div>
+                    <div class="beneficio-item">
+                        <span class="numero">-100%</span>
+                        <p>Uso de agrotóxicos</p>
+                    </div>
+                    <div class="beneficio-item">
+                        <span class="numero">3x</span>
+                        <p>Colheitas por ano</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Quiz Interativo -->
+    <section id="quiz" class="quiz-section">
+        <div class="container">
+            <h2 class="section-title">🎯 Quiz do Agricultor Sustentável</h2>
+            <p class="quiz-subtitle">Teste seus conhecimentos sobre agricultura sustentável!</p>
+            
+            <div id="quiz-container">
+                <div id="pergunta-container">
+                    <h3 id="pergunta-texto"></h3>
+                    <div id="opcoes-container"></div>
+                </div>
+                <div id="resultado-container" style="display: none;">
+                    <h3 id="resultado-texto"></h3>
+                    <p id="resultado-mensagem"></p>
+                    <button class="btn" onclick="reiniciarQuiz()">🔄 Refazer Quiz</button>
+                </div>
+            </div>
+            <div id="pontuacao" class="pontuacao"></div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>🌱 Projeto Agrinho 2026</h3>
+                    <p>Aluna do 3º ano do Ensino Médio</p>
+                    <p>Tema: Agro Forte, Futuro Sustentável</p>
+                </div>
+                <div class="footer-objetivos">
+                    <h4>ODS Relacionados</h4>
+                    <p>🌍 ODS 2 - Fome Zero</p>
+                    <p>💧 ODS 6 - Água Potável</p>
+                    <p>⚡ ODS 7 - Energia Limpa</p>
+                    <p>🌿 ODS 15 - Vida Terrestre</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 - Estufa de Soja Sustentável | Programa Agrinho</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
